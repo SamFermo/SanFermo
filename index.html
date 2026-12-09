@@ -1294,7 +1294,7 @@
         </div>
         <div class="faq-item" id="giftcards">
           <button class="faq-question" data-copy="faq.q5">Gift cards</button>
-          <div class="faq-answer" data-copy="faq.a5">Choose your amount and fill out the <a href="https://gateway.gravitylink.net/interface/epayform/V0tZLcVX9e2qMGpyQG74S0sFsVUQ2zVw/" target="_blank" rel="noopener">online gift card form</a>. We mail gift cards directly to the purchaser or the recipient — <strong>we don't offer electronic gift cards</strong>, so please allow time for the mail. Want to pick it up instead? Type "pickup" in the address line and we'll hold the card at the restaurant.</div>
+          <div class="faq-answer" data-copy="faq.a5">Choose your amount and fill out the <a href="https://gateway.gravitylink.net/pay/6nkt6hpg3vbfsy833/Yzmqqpdn" target="_blank" rel="noopener">online gift card form</a>. We mail gift cards directly to the purchaser or the recipient — <strong>we don't offer electronic gift cards</strong>, so please allow time for the mail. Want to pick it up instead? Type "pickup" in the address line and we'll hold the card at the restaurant.</div>
         </div>
         <div class="faq-item">
           <button class="faq-question" data-copy="faq.q6">Dining with children</button>
@@ -1367,7 +1367,7 @@
     <p data-copy="giftmodal.p1">Choose your amount and fill out the online form. We mail gift cards directly to the purchaser or the recipient.</p>
     <p data-copy="giftmodal.p2">We don't offer electronic gift cards, so please allow time for the mail.</p>
     <p data-copy="giftmodal.p3">Want to pick it up instead? Type "pickup" in the address line and we'll hold the card at the restaurant.</p>
-    <a href="https://gateway.gravitylink.net/interface/epayform/V0tZLcVX9e2qMGpyQG74S0sFsVUQ2zVw/" target="_blank" rel="noopener" class="btn btn-primary" id="giftModalBuy" data-copy="giftmodal.btn">Buy a gift card</a>
+    <a href="https://gateway.gravitylink.net/pay/6nkt6hpg3vbfsy833/Yzmqqpdn" target="_blank" rel="noopener" class="btn btn-primary" id="giftModalBuy" data-copy="giftmodal.btn">Buy a gift card</a>
   </dialog>
   <script>
   (function () {
@@ -1829,7 +1829,7 @@
     if (/opentable\.com/i.test(h)) return 'opentable';
     if (/chownow\.com/i.test(h)) return 'order';
     // 2026-11-09: new gift card form lives on gravitylink.net too, so match its key before the tickets rule.
-    if (/chargeitpro\.com|V0tZLcVX9e2qMGpyQG74S0sFsVUQ2zVw/i.test(h)) return 'giftcards';
+    if (/chargeitpro\.com|V0tZLcVX9e2qMGpyQG74S0sFsVUQ2zVw|6nkt6hpg3vbfsy833/i.test(h)) return 'giftcards';
     if (/gravitylink\.net/i.test(h)) return 'tickets';
     if (/^mailto:/i.test(h)) return 'email';
     if (/^tel:/i.test(h)) return 'call';
